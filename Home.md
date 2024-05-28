@@ -16,4 +16,18 @@
 
 * Instale la librería raylib en su computadora siguiendo las instrucciones en:
 
-    https://github.com/raysan5/raylib/wiki/Working-on-GNU-Linux
+~~~
+https://github.com/raysan5/raylib/wiki/Working-on-GNU-Linux
+~~~
+
+* Una vez instalado, para compilar el código ejecute el siguiente comando:
+
+~~~
+cc nombre_del_archivo.c -lraylib -lGL -lm -lpthread -ldl -lrt -lX11
+~~~
+
+* Para verificar que ha instalado raylib correctamente, compile y ejecute el siguiente ejemplo:
+
+~~~
+https://github.com/raysan5/raylib/blob/master/examples/text/text_input_box.c
+~~~
