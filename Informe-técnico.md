@@ -16,4 +16,4 @@
 
 ### getPhraseAndAddress()
 
-Esta función le solicita al usuario ingresar dos datos: la frase que desea buscar en los archivos pdf, y la dirección donde se encuentran dichos archivos. Tras guardar los datos, el programa continúa con la ejecución del algoritmo de búsqueda.
+Esta función le solicita al usuario ingresar dos datos mediante una GUI: la frase que desea buscar en los archivos pdf, y la dirección donde se encuentran dichos archivos. Tras guardar los datos, el programa continúa con la ejecución del algoritmo de búsqueda.
