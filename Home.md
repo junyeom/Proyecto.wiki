@@ -1,4 +1,4 @@
-# Scope
+## Scope
 
 * Programa escrito en C
 * El usuario ingresa una frase a través de una interfaz gráfica
@@ -7,27 +7,13 @@
 * A través de la interfaz gráfica, el programa imprime los resultados de la búsqueda.
 * Los resultados incluyen el archivo donde encontró la frase y la página del archivo.
 
-# Librerías utilizadas
+## Librerías utilizadas
 
 * Poppler
 * Raylib
 
-# Instrucciones para el usuario
+## Implementación
 
-* Instale la librería raylib en su computadora siguiendo las instrucciones en:
+### getPhraseAndAddress()
 
-~~~
-https://github.com/raysan5/raylib/wiki/Working-on-GNU-Linux
-~~~
-
-* Una vez instalado, para compilar el código ejecute el siguiente comando:
-
-~~~
-cc nombre_del_archivo.c -lraylib -lGL -lm -lpthread -ldl -lrt -lX11
-~~~
-
-* Para verificar que ha instalado raylib correctamente, compile y ejecute el siguiente ejemplo:
-
-~~~
-https://github.com/raysan5/raylib/blob/master/examples/text/text_input_box.c
-~~~
+Esta función le solicita al usuario ingresar dos datos: la frase que desea buscar en los archivos pdf, y la dirección donde se encuentran dichos archivos. Tras guardar los datos, el programa continúa con la ejecución del algoritmo de búsqueda.
